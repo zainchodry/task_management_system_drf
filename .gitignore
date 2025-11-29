@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Virtual environment
+venv/
+env/
+ENV/
+.vscode/
+
+# Environment variables
+.env
+*.env
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Byte-compiled / cache
+*.pickle
+*.pkl
+
+# Migrations (optional – keep if you want)
+# Uncomment if you don't want to track migration files
+# */migrations/*
+# !*/migrations/__init__.py
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Node (if frontend exists)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Coverage and testing
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+
+# Docker
+*.pid
+
+# Build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# JetBrains
+.idea/
+
+# Compiled translations
+*.mo
